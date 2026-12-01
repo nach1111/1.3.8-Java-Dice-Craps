@@ -5,7 +5,7 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
-        Scanner input = new Scanner(system.in); // Scanner creation/Next line from 1.2.9 
+        Scanner input = new Scanner(System.in); // Scanner creation/Next line from 1.2.9 
         
         boolean keepPlaying = true;
         System.out.println("🎲 Welcome to Street Craps! 🎲");
@@ -22,7 +22,7 @@ public class JavaCraps {
             // You must cast it to an (int) and shift the range to 1-6.
             int die1 = (int)(Math.random() * 6) +1; 
             int die2 = (int)(Math.random() * 6) +1;  //Math.random syntax 1.2.8 using Math.random to simulate two dice being rolled 
-            int comeOutRoll = die1 + die2
+            int comeOutRoll = die1 + die2; 
 
             System.out.println("You rolled a " + comeOutRoll);
             
@@ -55,6 +55,7 @@ public class JavaCraps {
                     currentRoll = die1 + die2;
                     
                     System.out.println("You rolled a " + currentRoll);
+                    dcondition = !(currentRoll == point || currentRoll == 7); 
                 }
                 
                 // Check why the loop stopped to determine win or loss
