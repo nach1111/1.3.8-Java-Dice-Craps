@@ -5,7 +5,7 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
-        // 1.2.9: A Scanner is being used in order to get an input from the player.
+        // 1.2.9: A scanner is being used in order to get an input from the player.
         Scanner input = new Scanner(System.in);
         
         boolean keepPlaying = true;
@@ -21,7 +21,11 @@ public class JavaCraps {
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
-            
+            // 1.2.8: I used Math.random() in order to roll numbers for the die.
+
+            int die1 = (int)(Math.random() * 6) + 1;
+            int die2 = (int)(Math.random() * 6) + 1;
+            int comeOutRoll = die1 + die2;
             
             int comeOutRoll = 7;
             System.out.println("You rolled a " + comeOutRoll);
@@ -45,8 +49,10 @@ public class JavaCraps {
                 // Write a while loop condition that continues rolling as long as:
                 // currentRoll is NOT the point AND currentRoll is NOT 7.
                 // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = ??;//Treat this as an if statement
-                while (dcondition) {
+                boolean dcondition = !(currentRoll == point || currentRoll == 7);
+                
+                while (dcondition)
+                {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
                     
@@ -55,6 +61,7 @@ public class JavaCraps {
                     currentRoll = die1 + die2;
                     
                     System.out.println("You rolled a " + currentRoll);
+                    dcondition = !(currentRoll == point || currentRoll == 7);
                 }
                 
                 // Check why the loop stopped to determine win or loss
