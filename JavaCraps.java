@@ -5,7 +5,7 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
-        
+        Scanner input = new Scanner(system.in); /* Scanner creation/Next line from 1.2.9 */
         
         boolean keepPlaying = true;
         System.out.println("🎲 Welcome to Street Craps! 🎲");
