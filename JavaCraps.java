@@ -45,7 +45,7 @@ public class JavaCraps {
                 // Write a while loop condition that continues rolling as long as:
                 // currentRoll is NOT the point AND currentRoll is NOT 7.
                 // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = !(currentRoll == point || currentRoll == 7);//Treat this as an if statement
+                boolean dcondition = !(currentRoll == point || currentRoll == 7);//Treat this as an if statement //DeMorgan 
                 while (dcondition) {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
