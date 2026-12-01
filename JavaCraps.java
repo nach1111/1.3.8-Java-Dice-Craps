@@ -5,7 +5,7 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
-        Scanner input = new Scanner(system.in); /* Scanner creation/Next line from 1.2.9 */
+        Scanner input = new Scanner(system.in); // Scanner creation/Next line from 1.2.9 
         
         boolean keepPlaying = true;
         System.out.println("🎲 Welcome to Street Craps! 🎲");
@@ -20,9 +20,10 @@ public class JavaCraps {
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
-            
-            
-            int comeOutRoll = 7;
+            int die1 = (int)(Math.random() * 6) +1; 
+            int die2 = (int)(Math.random() * 6) +1;  //Math.random syntax 1.2.8 using Math.random to simulate two dice being rolled 
+            int comeOutRoll = die1 + die2
+
             System.out.println("You rolled a " + comeOutRoll);
             
             // TODO 3: If / Else If Statements
