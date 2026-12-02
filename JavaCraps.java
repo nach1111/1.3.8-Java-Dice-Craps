@@ -8,7 +8,7 @@ public class JavaCraps {
         Scanner input = new Scanner(System.in); // Scanner creation from 1.2.9 being used to get input from the user 
         // also represents 1.2.2, because new Scanner is calling the constructor with System.in being the argument 
         boolean keepPlaying = true; 
-        System.out.println("🎲 Welcome to Street Craps! 🎲");
+        System.out.println("🎲 Welcome to Street Craps! 🎲"); //1.2.6 strings, where the text within the quotations is a string literal 
         
         // Main game loop
         while (keepPlaying) {
