@@ -72,8 +72,8 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (response.equalsIgnoreCase("yes")) {
-                keepPlaying = true;
+            if (response.equalsIgnoreCase("yes")) { // the equalsIgnoreCase is a string method (1.2.7) and is comparing the two strings 
+                keepPlaying = true;                 //line 75 also describes 1.2.4 for parameters, where "yes" is the argument being sent into the method
             } else {
                 keepPlaying = false;
                 System.out.println("Thanks for playing!");
