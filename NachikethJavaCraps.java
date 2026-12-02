@@ -14,7 +14,7 @@ public class NachikethJavaCraps {
         while (keepPlaying) {
             System.out.println("\n--- NEW ROUND ---");
             System.out.println("Press Enter to roll the Come Out roll...");
-            input.nextLine(); //nextLine: reads entire text written until the user to press enter, and doesn't store result
+            input.nextLine(); //nextLine: waits until user presses enter which acts as a pause between rolls/other actions
             
             // TODO 2: Static Math Class
             // Use Math.random() to simulate rolling two 6-sided dice.
