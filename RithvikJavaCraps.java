@@ -27,7 +27,6 @@ public class JavaCraps {
             int die2 = (int)(Math.random() * 6) + 1;
             int comeOutRoll = die1 + die2;
             
-            int comeOutRoll = 7;
             System.out.println("You rolled a " + comeOutRoll);
             
             // TODO 3: If / Else If Statements
