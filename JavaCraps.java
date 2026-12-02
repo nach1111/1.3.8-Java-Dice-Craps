@@ -1,20 +1,20 @@
 import java.util.Scanner; //1.2.9 Scanner, creating the scanner class which is telling Java where to find it
 
 public class JavaCraps {
-    public static void main(String[] args) {
+    public static void main(String[] args) { //Static: makes it so that the main belongs to the class and not to an object
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
         Scanner input = new Scanner(System.in); // Scanner creation from 1.2.9 being used to get input from the user 
         
-        boolean keepPlaying = true;
+        boolean keepPlaying = true; 
         System.out.println("🎲 Welcome to Street Craps! 🎲");
         
         // Main game loop
         while (keepPlaying) {
             System.out.println("\n--- NEW ROUND ---");
             System.out.println("Press Enter to roll the Come Out roll...");
-            input.nextLine();
+            input.nextLine(); //nextLine: reads entire text written until the user to press enter, and doesn't store result
             
             // TODO 2: Static Math Class
             // Use Math.random() to simulate rolling two 6-sided dice.
