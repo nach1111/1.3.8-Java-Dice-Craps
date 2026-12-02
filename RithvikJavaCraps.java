@@ -21,7 +21,7 @@ public class JavaCraps {
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
-            // 1.2.8: I used Math.random() in order to roll numbers for the die.
+            // 1.2.8: I used Math.random() in order to roll numbers for the die. This was also what I got wrong on my Unit 2 Test so this is my mastery for it.
 
             int die1 = (int)(Math.random() * 6) + 1;
             int die2 = (int)(Math.random() * 6) + 1;
