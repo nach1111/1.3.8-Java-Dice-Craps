@@ -6,6 +6,7 @@ public class JavaCraps {
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
         // 1.2.9: A scanner is being used in order to get an input from the player.
+        // 1.2.2: The scanned is calling a constructor since System.in would be the argument in this case.
         Scanner input = new Scanner(System.in);
         
         boolean keepPlaying = true;
