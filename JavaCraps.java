@@ -6,7 +6,7 @@ public class JavaCraps {
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
         Scanner input = new Scanner(System.in); // Scanner creation from 1.2.9 being used to get input from the user 
-        
+        // also represents 1.2.2, because new Scanner is calling the constructor with System.in being the argument 
         boolean keepPlaying = true; 
         System.out.println("🎲 Welcome to Street Craps! 🎲");
         
