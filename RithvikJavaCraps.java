@@ -78,7 +78,7 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (response.equals("yes")) // 1.2.4: A parameter is being used in the case of the response equalling "yes" or "no" which are the arguments being sent.
+            if (response.equals("yes"))
             {
                 keepPlaying = true;
             } 
