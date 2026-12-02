@@ -24,8 +24,8 @@ public class JavaCraps {
             int die2 = (int)(Math.random() * 6) +1;  //Math.random syntax 1.2.8 using Math.random to simulate two dice being rolled 
             int comeOutRoll = die1 + die2; 
 
-            System.out.println("You rolled a " + comeOutRoll);
-            
+            System.out.println("You rolled a " + comeOutRoll);  //this is showing 1.2.6 because it is showing string concatenation to display
+                                                                // the come out roll for the player 
             // TODO 3: If / Else If Statements
             // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
             if (comeOutRoll == 7 || comeOutRoll == 11) {
