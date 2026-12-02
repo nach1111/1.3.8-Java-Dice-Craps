@@ -1,6 +1,6 @@
 import java.util.Scanner; //1.2.9 Scanner, creating the scanner class which is telling Java where to find it
 
-public class JavaCraps {
+public class NachikethJavaCraps {
     public static void main(String[] args) { //Static: makes it so that the main belongs to the class and not to an object
         
         // TODO 1: Object Creation 
