@@ -31,3 +31,14 @@ A:
 Q: Create a truth table based on the game logic.
 
 A: 
+
+
+
+**VIDEO OF THE GAME IN PLAY
+
+
+
+https://github.com/user-attachments/assets/d5576d65-a937-4134-9709-d42f2bfb6120
+
+
+
