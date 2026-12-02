@@ -59,7 +59,7 @@ public class JavaCraps {
                     die1 = (int)(Math.random() * 6) + 1;
                     die2 = (int)(Math.random() * 6) + 1;
                     currentRoll = die1 + die2;
-                    
+                    // 1.2.6: The line below the comment shows a string being concatennated with another variable.
                     System.out.println("You rolled a " + currentRoll);
                     dcondition = !(currentRoll == point || currentRoll == 7);
                 }
@@ -78,7 +78,7 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (response.equals("yes"))
+            if (response.equals("yes")) // 1.2.4: A parameter is being used in the case of the response equalling "yes" or "no" which are the arguments being sent.
             {
                 keepPlaying = true;
             } 
