@@ -1,4 +1,4 @@
-import java.util.Scanner;
+import java.util.Scanner; //1.2.9 Scanner, creating the scanner class which is telling Java where to find it
 
 public class JavaCraps {
     public static void main(String[] args) {
