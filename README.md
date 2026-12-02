@@ -30,7 +30,8 @@ A:
 
 Q: Create a truth table based on the game logic.
 
-A: 
+A: <img width="448" height="210" alt="Screenshot 2026-12-02 at 11 27 58 AM" src="https://github.com/user-attachments/assets/90fef632-9058-4cba-9845-bca8166ddfc6" />
+
 
 
 
